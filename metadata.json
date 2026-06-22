@@ -1,0 +1,6 @@
+{
+  "name": "Rafli & Lia's 4th Anniversary",
+  "description": "A romantic 4th anniversary celebration website for Rafli and Lia featuring a media player, memories gallery, custom songs, and a personalized digital letter.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
